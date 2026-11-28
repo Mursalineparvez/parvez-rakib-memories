@@ -412,6 +412,24 @@ export const MEMORY_ALBUMS: MemoryAlbum[] = [
         driveUrl: 'https://drive.google.com/file/d/1K6Gg0dUJLWvDAlymlzSjabnXJLZ8e8w0/view?usp=drivesdk',
         thumbnailUrl: getDriveThumbnailUrl('1K6Gg0dUJLWvDAlymlzSjabnXJLZ8e8w0'),
       },
+      {
+        id: 'p-0-2',
+        driveId: '15uyJkca6tbwVBnT7wragE1zllygH-ORG',
+        driveUrl: 'https://drive.google.com/file/d/15uyJkca6tbwVBnT7wragE1zllygH-ORG/view?usp=drivesdk',
+        thumbnailUrl: getDriveThumbnailUrl('15uyJkca6tbwVBnT7wragE1zllygH-ORG'),
+      },
+      {
+        id: 'p-0-3',
+        driveId: '17zXigL4_I6UqqJ-Kzf7Kl1WtTMOEjs6C',
+        driveUrl: 'https://drive.google.com/file/d/17zXigL4_I6UqqJ-Kzf7Kl1WtTMOEjs6C/view?usp=drivesdk',
+        thumbnailUrl: getDriveThumbnailUrl('17zXigL4_I6UqqJ-Kzf7Kl1WtTMOEjs6C'),
+      },
+      {
+        id: 'p-0-4',
+        driveId: '1xG-XQiLvdF9kxW8XW99C0t3Peh5DReBI',
+        driveUrl: 'https://drive.google.com/file/d/1xG-XQiLvdF9kxW8XW99C0t3Peh5DReBI/view?usp=drivesdk',
+        thumbnailUrl: getDriveThumbnailUrl('1xG-XQiLvdF9kxW8XW99C0t3Peh5DReBI'),
+      },
     ],
   },
   {
